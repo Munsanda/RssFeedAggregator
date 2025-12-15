@@ -1,0 +1,16 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "RssAggregator", "RssAggregator\RssAggregator.csproj", "{F4380409-4AD2-4AFE-9712-B2C47E5221EC}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{F4380409-4AD2-4AFE-9712-B2C47E5221EC}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{F4380409-4AD2-4AFE-9712-B2C47E5221EC}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{F4380409-4AD2-4AFE-9712-B2C47E5221EC}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{F4380409-4AD2-4AFE-9712-B2C47E5221EC}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+EndGlobal

@@ -1,6 +1,6 @@
 @RssAggregator_HostAddress = http://localhost:5181
 
-GET {{RssAggregator_HostAddress}}/weatherforecast/
-Accept: application/json
+GET {{RssAggregator_HostAddress}}/api/Healthz
+Accept: application/json 
 
 ###
